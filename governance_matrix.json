@@ -1,0 +1,476 @@
+{
+  "_metadata": {
+    "project": "Asia AI Governance Compliance-Gap Checker",
+    "phase": "Phase 2 — Governance Matrix",
+    "compiled": "2026-06-20",
+    "source_document": "RESEARCH_NOTES.md",
+    "note": "Every field cites its source from Phase 1 research notes. Fields marked UNCONFIRMED could not be verified from reliable sources and should not be treated as confirmed regulatory fact.",
+    "disclaimer": "This matrix is a research prototype for a hackathon project. It is not legal advice. Compliance assessments derived from this matrix are illustrative, not authoritative."
+  },
+  "frameworks": {
+    "vietnam": {
+      "_label": "Vietnam — Law on Artificial Intelligence No. 134/2025/QH15",
+      "applicability": {
+        "value": "Covers all entities engaged in research, development, and use of AI systems in Vietnam. Applies to both domestic entities and foreign providers whose AI systems are deployed or used in Vietnam. Foreign high-risk AI providers subject to mandatory conformity certification must establish commercial presence or appoint an authorized representative in Vietnam. Other foreign high-risk providers must maintain a lawful local contact point.",
+        "source": "https://www.duanemorris.com (Vietnam AI Law client alert)",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "binding_status": {
+        "value": "MANDATORY LAW — legally binding national legislation",
+        "source": "https://www.bakermckenzie.com (Vietnam AI Law alert)",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "effective_date": {
+        "value": "March 1, 2026 (adopted December 10, 2025). Implementing decree No. 142/2026/ND-CP effective May 1, 2026.",
+        "source": "https://www.duanemorris.com; https://www.tilleke.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "risk_classification": {
+        "value": "Three-tier risk system: HIGH-RISK (may significantly affect life, health, lawful rights, public interests, or national security) | MEDIUM-RISK (may mislead, influence, or manipulate users; users cannot distinguish AI from human or AI-generated content) | LOW-RISK (all other systems). Specific list of high-risk systems being finalized via Prime Ministerial designation — not fully published as of mid-2026.",
+        "source": "https://oneasia.legal; https://www.kimchang.com; https://luatvietnam.vn",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "high_risk_triggers": {
+        "value": "Systems that may significantly affect: life, health, lawful rights and legitimate interests of individuals, public interests, or national security. Detailed sector-specific list being drafted by MoST for Prime Ministerial approval — not finalized as of mid-2026. Obligations defined in Articles 13–14 of Law 134/2025.",
+        "source": "https://www.kimchang.com; https://luatvietnam.vn",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "medium_risk_triggers": {
+        "value": "Systems that may mislead, influence, or manipulate users such that users cannot easily distinguish whether they are interacting with an AI or AI-generated content. Obligations defined in Article 15.",
+        "source": "https://www.kimchang.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "transparency_obligations": {
+        "value": "Medium-risk and high-risk systems have disclosure obligations. Medium-risk trigger is precisely the user's inability to distinguish AI interaction — implying mandatory labeling/disclosure. High-risk systems must maintain documentation and operation logs accessible to regulators. Specific article numbers for transparency/labeling obligations per tier require verification against primary text.",
+        "source": "https://www.kimchang.com; https://oneasia.legal",
+        "source_date": "2026-06-20",
+        "confidence": "partial — UNCONFIRMED on specific articles for labeling"
+      },
+      "data_localization": {
+        "value": "UNCONFIRMED — No specific data localization requirement found within Law 134/2025 itself. May be governed by the Law on Cybersecurity 2018 (applicable to AI systems processing data in Vietnam). Needs verification against primary texts.",
+        "source": "RESEARCH_NOTES.md — gap identified in Phase 1",
+        "source_date": "2026-06-20",
+        "confidence": "unconfirmed"
+      },
+      "human_oversight": {
+        "value": "High-risk AI systems must implement human oversight mechanisms (explicit obligation under Articles 13–14).",
+        "source": "https://luatvietnam.vn; https://oneasia.legal",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "pre_deployment_requirements": {
+        "value": "HIGH-RISK: Mandatory conformity assessment before market placement or operation. For PM-designated systems: third-party assessment by registered/recognized body. For other high-risk: provider self-assessment under State supervision. New assessment required for significant system changes. Systems must be registered in the National AI Database. MEDIUM-RISK: Notification to MoST of risk classification. LOW-RISK: No pre-deployment assessment required.",
+        "source": "https://luatvietnam.vn (Articles 13–15); https://oneasia.legal",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "enforcement_mechanism": {
+        "value": "Ministry of Science and Technology (MoST) — primary coordinating and oversight body. Manages the AI Single-window Portal and National Database on AI Systems. All risk-classified systems must notify MoST. Sector-specific regulators may also apply.",
+        "source": "https://oneasia.legal; https://www.savills.com.vn",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "penalties": {
+        "value": "Fines up to VND 2 billion (~USD 80,000) for organizations. Revenue-based fines for serious violations (approx. 2% of prior-year revenue).",
+        "source": "https://www.pertamapartners.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "grace_periods": {
+        "value": "Most sectors: 12 months from effective date (until March 1, 2027). Healthcare, Education, Finance: 18 months (until September 1, 2027).",
+        "source": "https://www.pertamapartners.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "data_governance": {
+        "value": "High-risk providers must manage training, testing, and operational data to ensure quality and conformity with the system's intended use.",
+        "source": "https://luatvietnam.vn",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      }
+    },
+
+    "india": {
+      "_label": "India — Seven Sutras AI Governance Framework + DPDP Act 2023",
+      "applicability": {
+        "value": "Seven Sutras Guidelines apply broadly to AI developers, deployers, and users in India (voluntary). DPDP Act 2023 applies to any entity ('data fiduciary') that processes digital personal data within India, or processes data of Indian residents outside India. Entities designated as Significant Data Fiduciaries (SDFs) face heightened obligations. No sector exclusions stated.",
+        "source": "https://indiacode.nic.in (DPDP Act text); https://www.meity.gov.in",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "binding_status": {
+        "value": "DUAL STATUS — Seven Sutras AI Governance Guidelines are VOLUNTARY/ADVISORY (not legally binding). DPDP Act 2023 and DPDP Rules 2025 are MANDATORY (binding law). Authoritative version of the Guidelines: February 15, 2026 re-issuance by Office of the Principal Scientific Adviser (original: November 5, 2025 by MeitY). No dedicated AI law as of June 2026.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228315; https://www.lexology.com/library/detail.aspx?g=ffc0c58c-3727-4472-9914-5fa6a33ffffd",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "effective_date": {
+        "value": "DPDP Act 2023: enacted August 2023. DPDP Rules 2025: notified November 13, 2025. Full enforcement compliance expected by May 13, 2027. Seven Sutras Guidelines: authoritative version February 15, 2026 (original November 5, 2025).",
+        "source": "https://www.ey.com; https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228315",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "risk_classification": {
+        "value": "NO FORMAL NATIONAL RISK TIERS. India uses a social-context risk approach focused on: (a) national security impacts, (b) harms to vulnerable groups — deepfakes targeting women, child safety, language-based discrimination, caste bias. No pre-deployment classification gate. Risk designation is ex-post, assessed after harm or breach is identified. Sector regulators (RBI, SEBI, IRDAI) apply their own independent risk frameworks for financial, securities, and insurance AI respectively.",
+        "source": "https://www.privacyworld.blog/2025/12/india-issues-2025-ai-governance-guidelines-how-it-compares-other-global-ai-acts/; https://natlawreview.com/article/india-issues-2025-ai-governance-guidelines-how-it-compares-other-global-ai-acts",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "high_risk_triggers": {
+        "value": "No formal 'high-risk' designation trigger at national level. Risk depends on: (1) deployment sector (finance/health/education trigger sector-regulator scrutiny), (2) whether system affects vulnerable groups (deepfakes of women, child safety, caste bias), (3) national security implications. All assessed ex-post — no pre-deployment classification required.",
+        "source": "https://www.privacyworld.blog/2025/12/india-issues-2025-ai-governance-guidelines-how-it-compares-other-global-ai-acts/",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "transparency_obligations": {
+        "value": "'Understandable by Design' sutra signals intent for explainability. DPDP Act requires disclosure of data processing purposes to data principals. IT Intermediary Rules include Deepfake Amendments (watermarking/provenance via C2PA standards). No specific AI-output labeling requirement confirmed as of June 2026.",
+        "source": "https://indiacode.nic.in; https://www.lexology.com/library/detail.aspx?g=ffc0c58c-3727-4472-9914-5fa6a33ffffd",
+        "source_date": "2026-06-20",
+        "confidence": "partial — labeling requirement UNCONFIRMED"
+      },
+      "data_localization": {
+        "value": "NO blanket data localization mandate. Cross-border transfers allowed subject to government-approved whitelist of permitted countries/territories. Whitelist not yet published as of June 2026.",
+        "source": "https://indiacode.nic.in",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed — whitelist UNCONFIRMED"
+      },
+      "human_oversight": {
+        "value": "Not explicitly required by the DPDP Act or Seven Sutras Guidelines as a general mandate. 'People First' and 'Accountability' sutras imply human oversight as a principle. Graded liability framework distinguishes developers, deployers, and users — implying accountability chains that incentivize oversight without mandating it.",
+        "source": "https://www.lexology.com/library/detail.aspx?g=ffc0c58c-3727-4472-9914-5fa6a33ffffd",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed (absence of explicit requirement)"
+      },
+      "pre_deployment_requirements": {
+        "value": "NO ex-ante licensing or pre-deployment approval required at national level. This is a defining distinction from Vietnam and China. DPIA required periodically for Significant Data Fiduciaries (SDFs) — but this is ongoing, not a pre-launch gate. Regulatory sandbox pathway available (medium-term plan) for deploying in ambiguous/high-risk categories under supervision without immediate penalties. Sector regulators may impose their own pre-deployment checks.",
+        "source": "https://www.lexology.com/library/detail.aspx?g=ffc0c58c-3727-4472-9914-5fa6a33ffffd; https://theaitrack.com/india-ai-governance-guidelines-2025/",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "enforcement_mechanism": {
+        "value": "Data Protection Board of India — investigates data breaches, imposes DPDP penalties. Sector regulators: RBI (financial AI), SEBI (securities AI), IRDAI (insurance AI). Three new AI-specific bodies being established but not yet operational as of June 2026: AI Governance Group (AIGG, apex policy), Technology & Policy Expert Committee (TPEC, advisory), AI Safety Institute (AISI, technical oversight). Currently no centralized AI-specific enforcement body.",
+        "source": "https://www.seclore.com; https://theaitrack.com/india-ai-governance-guidelines-2025/; https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228315",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "penalties": {
+        "value": "Under DPDP Act 2023: Failure to maintain security safeguards — up to INR 250 Crore (~USD 30M). Failure to notify board/individuals of breach — up to INR 200 Crore (~USD 24M). Breach of children's data obligations — up to INR 200 Crore. Breach of additional SDF obligations — up to INR 150 Crore. Other violations — up to INR 50 Crore (~USD 6M). No AI-specific penalty regime beyond DPDP Act as of June 2026.",
+        "source": "https://dpdpa.com (DPDP Act penalty table)",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "grace_periods": {
+        "value": "DPDP Rules 2025 notified November 13, 2025. Full compliance enforcement expected by May 13, 2027 (~18 months from rules notification).",
+        "source": "https://www.ey.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "data_governance": {
+        "value": "Consent required for processing personal data including AI training data. Purpose limitation and data minimization apply to all data fiduciaries. SDFs must appoint India-based DPO, conduct independent audits, and perform periodic DPIAs.",
+        "source": "https://indiacode.nic.in; https://www.meity.gov.in",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      }
+    },
+
+    "china": {
+      "_label": "China — Sector-Specific AI Regulatory Framework (Three Core Instruments + PIPL/CSL)",
+      "applicability": {
+        "value": "No single unified AI law. Three binding sector-specific instruments: (1) Algorithmic Recommendation Provisions (Mar 2022) — covers internet-based services using algorithmic recommendations. (2) Deep Synthesis Provisions (Jan 2023) — covers providers of AI-generated audio, video, text, image services. (3) GenAI Services Measures (Aug 2023) — covers public-facing generative AI services in China. PIPL applies to any entity processing personal data in China or of Chinese residents. CSL applies to cybersecurity and critical information infrastructure. Foreign providers offering covered services in China are subject to all applicable measures.",
+        "source": "https://alexmakosz.ca; https://www.whitecase.com; https://stanford.edu",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "binding_status": {
+        "value": "MANDATORY — all three AI-specific instruments are legally binding administrative provisions issued by CAC. PIPL and Cybersecurity Law (CSL) are also mandatory. No voluntary tier in China's AI framework.",
+        "source": "https://alexmakosz.ca; https://www.china-briefing.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "effective_date": {
+        "value": "Algorithmic Recommendation Provisions: March 1, 2022. Deep Synthesis Provisions: January 10, 2023. GenAI Services Measures: August 15, 2023. Technical standards GB 45438-2025 (AI content labeling): September 1, 2025.",
+        "source": "https://alexmakosz.ca; https://gaeedu.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "risk_classification": {
+        "value": "NO unified national risk classification system. Each instrument has its own applicability triggers: Algorithmic Recommendation — applies if service uses algorithmic recommendations. Deep Synthesis — applies if service generates synthetic media. GenAI — applies if service provides public-facing generative AI. Sector-specific regulations for finance (PBOC), healthcare (NHSA), autonomous vehicles apply additional layer. Regulatory posture varies by sector under 'AI+' initiative: permissive for manufacturing/agriculture; strict for public-facing GenAI and surveillance.",
+        "source": "https://stanford.edu; https://www.ibanet.org; https://www.sesec.eu",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "high_risk_triggers": {
+        "value": "No formal 'high-risk' classification. Highest compliance burden applies to: (1) public-facing GenAI services (mandatory security assessment + algorithm filing + content moderation + socialist values alignment), (2) deep synthesis / deepfake services (real-name verification + security assessment + content labeling), (3) surveillance / facial recognition (Public Security Bureau scrutiny — full security review). Not covered by AI+ permissiveness.",
+        "source": "https://alexmakosz.ca; https://www.sesec.eu",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "transparency_obligations": {
+        "value": "Algorithmic Recommendation: users must be able to understand why they receive specific content recommendations; right to opt out. Deep Synthesis: all AI-generated content (audio, video, text, images) must be clearly labeled to prevent public deception. GenAI: content moderation and accountability for outputs. Technical standard GB 45438-2025 (effective Sep 1, 2025) mandates labeling of AI-generated content.",
+        "source": "https://alexmakosz.ca; https://gaeedu.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "data_localization": {
+        "value": "STRONG DATA LOCALIZATION REQUIREMENT. Personal information and 'important data' collected within mainland China must be stored on servers physically located in China. Cross-border transfers subject to: (a) CAC-led security assessment for Critical Information Infrastructure Operators / entities processing large data volumes; (b) standard contract or certification path for smaller entities. Lighter compliance path for lower-volume, non-sensitive transfers per Provisions on Cross-Border Data Flows (effective March 2024). AI providers generally expected to maintain China-specific models, datasets, and governance infrastructure distinct from global operations.",
+        "source": "Search result summary; https://www.china-briefing.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "human_oversight": {
+        "value": "UNCONFIRMED — No explicit general human-in-the-loop requirement found across the three primary AI regulations. Sector-specific rules (finance, healthcare) may impose such requirements. The 'tolerant and cautious' AI+ posture does not create a human oversight mandate. Needs verification against primary regulation texts.",
+        "source": "RESEARCH_NOTES.md — gap identified in Phase 1",
+        "source_date": "2026-06-20",
+        "confidence": "unconfirmed"
+      },
+      "pre_deployment_requirements": {
+        "value": "MANDATORY PRE-DEPLOYMENT REQUIREMENTS for GenAI services: security assessment filing with CAC before public launch; algorithm filing with CAC. Deep Synthesis services: security assessment before launch; real-name user verification system must be in place. Algorithmic Recommendation: no explicit pre-launch assessment found, but algorithm filing applies. Technical standards (GB/T 45654-2025) specify security requirements for GenAI services.",
+        "source": "https://alexmakosz.ca; https://gaeedu.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "enforcement_mechanism": {
+        "value": "CAC (Cyberspace Administration of China) — primary regulator for internet-facing AI services. Sector co-regulators: PBOC (financial AI), NHSA (healthcare AI), CBIRC (insurance AI), Public Security Bureau (surveillance/biometrics). Enforcement tools: algorithm filing system, mandatory security assessments, national enforcement campaigns, 'typical violation cases' publications, app store delisting.",
+        "source": "https://www.china-briefing.com; search result summary",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "penalties": {
+        "value": "AI-specific instruments (Algorithmic Recommendation, Deep Synthesis, GenAI Measures): primarily administrative/operational sanctions — warning, rectification order, service suspension, delisting. Specific monetary fines under these three instruments: UNCONFIRMED. PIPL (applies to all AI providers processing personal data): up to 5% of prior-year annual revenue — CONFIRMED. Cybersecurity Law (CSL): fines up to CNY 1 million for organizations; higher for Critical Information Infrastructure Operators.",
+        "source": "https://www.china-briefing.com; search result summary",
+        "source_date": "2026-06-20",
+        "confidence": "partial — PIPL 5% confirmed; AI-specific fines unconfirmed"
+      },
+      "grace_periods": {
+        "value": "No sector-wide grace period. Each instrument effective immediately from stated date. 'Tolerant and cautious' regulatory posture implies some enforcement leniency in priority AI+ sectors (manufacturing, agriculture) but this is an enforcement posture, not a legal exemption.",
+        "source": "https://www.sesec.eu; https://www.ibanet.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "data_governance": {
+        "value": "GenAI training data must be legitimate — no unauthorized personal data, no copyright violations. Real-name user verification required for deep synthesis services. Outputs must align with 'socialist core values' for GenAI (no content subverting state power, undermining national unity, disrupting social order). Technical standard GB/T 45674-2025 governs data annotation security.",
+        "source": "https://alexmakosz.ca; https://gaeedu.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      }
+    },
+
+    "asean": {
+      "_label": "ASEAN — Guide on AI Governance and Ethics (Feb 2024) + Generative AI Supplement (Jan 2025)",
+      "applicability": {
+        "value": "Intended for organizations designing, developing, and deploying AI systems in ASEAN member states (Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam). Voluntary — no binding legal scope. Vietnam as ASEAN member has its own binding national AI Law which supersedes the ASEAN Guide where they conflict.",
+        "source": "https://asean.org; https://www.pertamapartners.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "binding_status": {
+        "value": "VOLUNTARY AND NON-BINDING — no direct legal obligations imposed on any organization. Serves as a principle-based soft-law framework for regional alignment. Future binding elements anticipated via ASEAN Digital Economy Framework Agreement (DEFA), expected end of 2026.",
+        "source": "https://www.pertamapartners.com; https://asiapacific.ca",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "effective_date": {
+        "value": "ASEAN Guide on AI Governance and Ethics: adopted February 2024 by all 10 member states. Generative AI Supplement: published January 2025. ASEAN Responsible AI Roadmap (2025–2030): adopted March 2025.",
+        "source": "https://asean.org; https://rajahtannasia.com; https://www.pertamapartners.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "risk_classification": {
+        "value": "NONE — the ASEAN Guide does not include a risk-tiered classification system. The 2025 Generative AI Supplement identifies six categories of GenAI risk (misinformation, deepfakes, bias, privacy, security, automation bias) but does not assign binding tiers or compliance thresholds.",
+        "source": "https://asean.org; https://drewnapier.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "high_risk_triggers": {
+        "value": "NOT APPLICABLE — no formal high-risk classification or trigger mechanism. The GenAI supplement identifies misinformation, deepfakes, bias, and privacy violations as key risk categories warranting attention, but imposes no mandatory compliance threshold.",
+        "source": "https://drewnapier.com; https://aigl.blog",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "transparency_obligations": {
+        "value": "PRINCIPLE ONLY — Transparency and Explainability is the first of seven core principles. Requires clear disclosure of AI usage, purpose, and data involved; AI decision-making should be understandable. Not a binding legal obligation; no enforcement mechanism.",
+        "source": "https://asean.org; https://iasgyan.in",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "data_localization": {
+        "value": "NOT ADDRESSED — the ASEAN Guide does not include data localization requirements. Privacy and Data Governance is one of the seven principles, but it does not mandate local data storage. Individual member state data laws apply.",
+        "source": "https://asean.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "human_oversight": {
+        "value": "PRINCIPLE ONLY — Human-centricity is one of the seven core principles: AI should be developed to benefit society and prioritize human interests. No binding human-in-the-loop requirement.",
+        "source": "https://asean.org; https://iasgyan.in",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "pre_deployment_requirements": {
+        "value": "NONE — no pre-deployment assessment, registration, or approval required. The 2025 GenAI Supplement proposes testing and assurance as one of nine policy areas, but this is a recommendation, not a mandate.",
+        "source": "https://drewnapier.com",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "enforcement_mechanism": {
+        "value": "NONE — the ASEAN Guide is voluntary and has no enforcement body, no penalty regime, and no complaint mechanism. The ASEAN Secretariat provides soft coordination only. Future: ASEAN Responsible AI Roadmap (2025–2030) coordinates national implementation across members; ASEAN DEFA (anticipated end-2026) may formalize some elements.",
+        "source": "https://www.pertamapartners.com; https://asiapacific.ca",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "penalties": {
+        "value": "NONE — voluntary framework has no penalty regime whatsoever.",
+        "source": "https://asean.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "grace_periods": {
+        "value": "NOT APPLICABLE — no binding obligations, therefore no grace periods.",
+        "source": "https://asean.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "data_governance": {
+        "value": "PRINCIPLE ONLY — Privacy and Data Governance is the sixth core principle: respect individual privacy; implement responsible data collection, storage, and usage practices. No binding data governance obligations. Individual member state laws (e.g., Vietnam's AI Law, Singapore's PDPA) apply binding requirements.",
+        "source": "https://asean.org",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      },
+      "seven_principles": {
+        "value": [
+          "Transparency and Explainability",
+          "Fairness and Equity",
+          "Security and Safety",
+          "Robustness and Reliability",
+          "Human-centricity",
+          "Privacy and Data Governance",
+          "Accountability and Integrity"
+        ],
+        "source": "https://asean.org; https://iasgyan.in",
+        "source_date": "2026-06-20",
+        "confidence": "confirmed"
+      }
+    }
+  },
+
+  "cross_framework_comparison": {
+    "note": "Quick-reference comparison across all four frameworks on key compliance dimensions.",
+    "dimensions": {
+      "binding_status": {
+        "vietnam": "Mandatory law",
+        "india": "Voluntary (AI Guidelines) + Mandatory (DPDP Act for data)",
+        "china": "Mandatory (sector-specific)",
+        "asean": "Voluntary"
+      },
+      "effective_date": {
+        "vietnam": "March 1, 2026",
+        "india": "DPDP Act 2023; Rules Nov 2025; enforcement May 2027",
+        "china": "2022–2023 (by regulation); GB 45438-2025 labeling standard Sep 2025",
+        "asean": "February 2024"
+      },
+      "risk_classification": {
+        "vietnam": "3 tiers: High / Medium / Low",
+        "india": "No formal tiers. Social-context risk approach (national security, vulnerable group harms). Sector regulators apply own frameworks independently.",
+        "china": "No unified system. Sector-specific triggers per CAC instrument.",
+        "asean": "None"
+      },
+      "pre_deployment_assessment": {
+        "vietnam": "Required for High-Risk (conformity assessment); notification for Medium-Risk",
+        "india": "None at national level. DPIA for SDFs (ongoing, not pre-launch). Sandbox pathway available.",
+        "china": "Required for GenAI (security assessment + algorithm filing) and Deep Synthesis (security assessment)",
+        "asean": "None"
+      },
+      "data_localization": {
+        "vietnam": "UNCONFIRMED — may apply via Cybersecurity Law 2018",
+        "india": "No blanket mandate. Cross-border transfers subject to country whitelist (not yet published)",
+        "china": "YES — personal data and 'important data' must remain in China",
+        "asean": "Not addressed"
+      },
+      "human_oversight": {
+        "vietnam": "Required for High-Risk AI systems (explicit legal obligation)",
+        "india": "Not explicitly mandated; implied by accountability sutras and graded liability",
+        "china": "UNCONFIRMED — not found in core AI regulations; sector-specific rules may apply",
+        "asean": "Principle only (Human-centricity)"
+      },
+      "transparency_disclosure": {
+        "vietnam": "Required for Medium-Risk (AI disclosure/labeling) and High-Risk (documentation, logs)",
+        "india": "Data processing disclosure (DPDP); deepfake watermarking via IT Rules; no general AI-output labeling confirmed",
+        "china": "Mandatory AI content labeling (Deep Synthesis + GB 45438-2025); algorithm transparency (Algorithmic Recommendation)",
+        "asean": "Principle only"
+      },
+      "penalties_summary": {
+        "vietnam": "Up to VND 2 billion + ~2% prior-year revenue for serious violations",
+        "india": "Up to INR 250 Crore (~USD 30M) under DPDP Act",
+        "china": "Up to 5% prior-year revenue (PIPL) + operational suspension under AI-specific rules",
+        "asean": "None"
+      },
+      "enforcement_body": {
+        "vietnam": "Ministry of Science and Technology (MoST)",
+        "india": "Data Protection Board + RBI/SEBI/IRDAI (sector). AIGG/TPEC/AISI being established.",
+        "china": "CAC (primary) + PBOC/NHSA/CBIRC (sector)",
+        "asean": "None (ASEAN Secretariat — soft coordination only)"
+      }
+    }
+  },
+
+  "unconfirmed_fields": [
+    {
+      "id": 1,
+      "jurisdiction": "vietnam",
+      "field": "transparency_obligations",
+      "detail": "Specific article numbers governing transparency/labeling obligations for medium-risk AI systems — requires verification against primary text of Law 134/2025."
+    },
+    {
+      "id": 2,
+      "jurisdiction": "vietnam",
+      "field": "data_localization",
+      "detail": "Whether data localization requirements apply under Law 134/2025 itself or only under the Law on Cybersecurity 2018."
+    },
+    {
+      "id": 3,
+      "jurisdiction": "india",
+      "field": "applicability — SDF designation",
+      "detail": "Specific criteria/thresholds for Significant Data Fiduciary designation not yet fully published in DPDP Rules as of June 2026."
+    },
+    {
+      "id": 4,
+      "jurisdiction": "india",
+      "field": "data_localization — country whitelist",
+      "detail": "Approved country whitelist for cross-border data transfers not yet published by government as of June 2026."
+    },
+    {
+      "id": 5,
+      "jurisdiction": "india",
+      "field": "transparency_obligations — AI labeling",
+      "detail": "No confirmed AI-output labeling requirement under India's current framework (distinct from data processing disclosures)."
+    },
+    {
+      "id": 6,
+      "jurisdiction": "china",
+      "field": "penalties — AI-specific instruments",
+      "detail": "Specific monetary fine amounts under the three core AI regulations (Algorithmic Recommendation 2022, Deep Synthesis 2023, GenAI Measures 2023) as distinct from PIPL/CSL fines — not confirmed in searched sources."
+    },
+    {
+      "id": 7,
+      "jurisdiction": "china",
+      "field": "human_oversight",
+      "detail": "Explicit human-in-the-loop requirement across the three core AI regulations — not found in secondary sources; needs primary text verification."
+    },
+    {
+      "id": 8,
+      "jurisdiction": "asean",
+      "field": "pre_deployment_requirements — GenAI supplement",
+      "detail": "Full list of nine policy areas proposed in the January 2025 Generative AI Supplement — only three confirmed (content provenance, incident reporting, testing and assurance)."
+    },
+    {
+      "id": 9,
+      "jurisdiction": "india",
+      "field": "enforcement_mechanism — new bodies",
+      "detail": "Operational timeline for AIGG, TPEC, and AISI — formal establishment underway but no confirmed operational dates published as of June 2026."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asia AI Governance Compliance Checker | Apart Research Hackathon</title>
+  <meta name="description" content="Check compliance of your AI product across Vietnam, India, China, and ASEAN AI governance frameworks. Research prototype for Apart Research Asia AI Safety Hackathon." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>" />
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <span class="header-logo">⚖️</span>
+        <div>
+          <div class="header-title">Asia AI Governance Checker</div>
+          <div class="header-sub">Vietnam · India · China · ASEAN</div>
+        </div>
+      </div>
+      <div class="header-badge">
+        <span class="badge-dot"></span>
+        Apart Research · Hackathon Prototype
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1 class="hero-title">AI Governance Compliance Gap Checker</h1>
+      <p class="hero-desc">
+        Describe a hypothetical AI product and see how it would fare across four Asian AI governance frameworks.
+        The LLM reasons over a research-backed structured matrix — not memory — to flag compliance status,
+        key obligations, and cross-jurisdictional conflicts.
+      </p>
+      <div class="disclaimer-banner">
+        <span class="disclaimer-icon">⚠️</span>
+        <span><strong>Research prototype only.</strong> Assessments are illustrative, not authoritative legal advice. Matrix compiled June 2026; regulations evolve. Consult a qualified lawyer for actual compliance decisions.</span>
+      </div>
+    </section>
+
+    <!-- Input section -->
+    <section class="input-section">
+      <div class="input-card">
+        <div class="input-header">
+          <h2 class="input-title">Describe your AI product</h2>
+          <p class="input-hint">Include: what the system does, who uses it, what sector, what data it processes, and where it will be deployed.</p>
+        </div>
+
+        <!-- Demo buttons -->
+        <div class="demo-label">Quick demos — click to load:</div>
+        <div class="demo-grid">
+          <button class="demo-btn" data-demo="genai-banking">
+            <span class="demo-icon">🏦</span>
+            <span class="demo-text">GenAI banking chatbot giving personalised financial advice to retail consumers</span>
+          </button>
+          <button class="demo-btn" data-demo="hiring-ai">
+            <span class="demo-icon">📋</span>
+            <span class="demo-text">AI hiring & recruitment tool that screens CVs and ranks candidates using ML scoring</span>
+          </button>
+          <button class="demo-btn" data-demo="deepfake-detection">
+            <span class="demo-icon">🔍</span>
+            <span class="demo-text">Deepfake detection tool for social media platforms to identify synthetic media</span>
+          </button>
+          <button class="demo-btn" data-demo="facial-surveillance">
+            <span class="demo-icon">📸</span>
+            <span class="demo-text">Facial recognition surveillance system deployed in public spaces by city authorities</span>
+          </button>
+        </div>
+
+        <div class="textarea-wrap">
+          <textarea
+            id="product-input"
+            class="product-textarea"
+            placeholder="Example: A generative AI chatbot deployed in consumer banking that gives personalised financial advice to retail customers, processes their transaction history and personal data, and is available via mobile app in Vietnam and India…"
+            rows="5"
+          ></textarea>
+          <div class="char-count" id="char-count">0 / 1000</div>
+        </div>
+
+        <!-- API Key + Model -->
+        <div class="api-row">
+          <div class="api-row-fields">
+            <div class="api-field-group" style="flex:1">
+              <label class="api-label" for="api-key-input">Gemini API Key</label>
+              <div class="api-input-wrap">
+                <input
+                  type="password"
+                  id="api-key-input"
+                  class="api-input"
+                  placeholder="AIza…"
+                />
+                <button class="toggle-key-btn" id="toggle-key-btn" title="Show/hide key">👁</button>
+              </div>
+            </div>
+            <div class="api-field-group">
+              <label class="api-label" for="model-select">Model</label>
+              <select id="model-select" class="model-select">
+                <option value="gemini-2.5-flash" selected>gemini-2.5-flash ✅ (recommended)</option>
+                <option value="gemini-2.0-flash">gemini-2.0-flash</option>
+                <option value="gemini-2.0-flash-lite">gemini-2.0-flash-lite</option>
+                <option value="gemini-2.5-pro">gemini-2.5-pro (slower)</option>
+              </select>
+            </div>
+          </div>
+          <span class="api-note">Key stays in your browser only. Use <strong>gemini-1.5-flash</strong> if you don't have billing enabled.</span>
+        </div>
+
+        <button class="check-btn" id="check-btn" disabled>
+          <span id="btn-icon">⚡</span>
+          <span id="btn-text">Check Compliance</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Results section -->
+    <section class="results-section" id="results-section" hidden>
+      <div class="results-header">
+        <h2 class="results-title">Compliance Assessment</h2>
+        <div class="results-product-label" id="results-product-label"></div>
+      </div>
+
+      <!-- Jurisdiction cards -->
+      <div class="cards-grid" id="cards-grid"></div>
+
+      <!-- Conflicts panel -->
+      <div class="conflicts-panel" id="conflicts-panel" hidden>
+        <h3 class="conflicts-title">⚡ Cross-Jurisdictional Conflicts Flagged</h3>
+        <div id="conflicts-list"></div>
+      </div>
+
+      <!-- Raw reasoning toggle -->
+      <details class="raw-panel">
+        <summary class="raw-toggle">View full LLM reasoning</summary>
+        <pre class="raw-content" id="raw-content"></pre>
+      </details>
+    </section>
+
+    <!-- Error panel -->
+    <div class="error-panel" id="error-panel" hidden>
+      <span class="error-icon">❌</span>
+      <div>
+        <div class="error-title">Something went wrong</div>
+        <div class="error-msg" id="error-msg"></div>
+      </div>
+    </div>
+
+    <!-- Loading overlay -->
+    <div class="loading-overlay" id="loading-overlay" hidden>
+      <div class="loading-card">
+        <div class="spinner"></div>
+        <div class="loading-title">Checking compliance…</div>
+        <div class="loading-sub" id="loading-sub">Building compliance prompt</div>
+        <button class="cancel-btn" id="cancel-btn">✕ Cancel</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <strong>Apart Research · Asia AI Safety Hackathon · June 2026</strong><br/>
+        Governance & Geopolitics Track · Research Prototype — Not Legal Advice
+      </div>
+      <div class="footer-right">
+        Matrix sources: Duane Morris · Baker McKenzie · OneAsia Legal · ASEAN.org · PIB India · China Briefing · Pertama Partners
+      </div>
+    </div>
+  </footer>
+
+  <script src="checker.js?v=5"></script>
+</body>
+</html>

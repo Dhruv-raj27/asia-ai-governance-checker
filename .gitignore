@@ -1,0 +1,10 @@
+# Python virtual environment (not needed — no Python dependencies in the tool)
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Editor
+.gemini/
